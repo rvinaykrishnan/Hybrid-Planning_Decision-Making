@@ -1,0 +1,38 @@
+[
+  {
+    "index": 0,
+    "query": "How much Anmol singh paid for his DLF apartment via Capbridge?",
+    "answer": "Capbridge paid Rs. 42.94 Crore to DLF for an apartment in The Camellias project. The apartment was initially booked by Jasminder Kaur. The allotment was later substituted in favor of Capbridge.",
+    "timestamp": 1764053494.2494469
+  },
+  {
+    "index": 1,
+    "query": "What is the log value of the amount that Anmol singh paid for his DLF apartment via Capbridge?",
+    "answer": "The log value of 42.94 crores (Rs. 429,400,000) is approximately 19.877899. This information was retrieved from historical conversation data.",
+    "timestamp": 1764053516.562135
+  },
+  {
+    "index": 2,
+    "query": "What is the relationship between Gensol and Go-Auto?",
+    "answer": "Go-Auto Private Limited was the stated supplier of EVs to Gensol Engineering Limited, but funds transferred from Gensol to Go-Auto for these purchases were often routed back to Gensol or related entities, indicating a complex financial arrangement and potential fund diversion.",
+    "timestamp": 1764053545.824712
+  },
+  {
+    "index": 3,
+    "query": "What was the stock market impact of the 2008 financial crisis on Indian IT companies?",
+    "answer": "The 2008 financial crisis significantly impacted Indian IT companies, with the NSE's Indian IT index plunging 58 percent (NDTV Profit, Result 1). The Indian stock market experienced a massive loss of approximately US $450 billion in January 2008 (allresearchjournal.com, Result 6). The Indian stock market is highly reactive to changes in the global financial system (ijfmr.com, Result 7), and the market crash was particularly challenging for the Indian financial sector (npilipenka.com, Result 9).",
+    "timestamp": 1764053574.8375711
+  },
+  {
+    "index": 4,
+    "query": "Compare the renewable energy capacity and targets between India and Germany as of 2024.",
+    "answer": "As of 2024, India has surpassed Germany to become the world's third-largest wind and solar electricity producer, with India's solar energy capacity reaching 94.17 GW and wind capacity reaching 47.96 GW; India added 27 GW of renewable energy capacity in 2024. Germany's installed onshore wind capacity totalled 63.5 GW at the end of 2024, with a target of 115 GW by 2030, and Germany issued approvals for nearly 15 GW of onshore wind capacity in 2024.",
+    "timestamp": 1764053613.787928
+  },
+  {
+    "index": 5,
+    "query": "Given that Indian IT companies lost 40-60% in value during the 2008 crisis and India is now generating 185 GW of renewable energy, how has India's economic resilience and energy security improved since 2008?",
+    "answer": "Since the 2008 crisis, India's economic resilience and energy security have improved through a focus on self-reliance in the energy sector, economic reforms since 1991 contributing to sustained economic growth, a strong push toward renewable energy sources with non-fossil fuel capacity reaching 217.62 GW in January 2025, and wind energy development reaching 48.16 GW of installed capacity. India's economy is also being described as resilient with growth and energy security.",
+    "timestamp": 1764053661.373455
+  }
+]

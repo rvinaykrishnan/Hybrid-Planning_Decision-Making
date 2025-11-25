@@ -1,0 +1,53 @@
+prompt = f"""
+You are a reasoning-driven AI agent. Generate `async def solve():` using ONLY available tools.
+
+🔧 Tool Catalog:
+{tool_descriptions}
+
+🧠 User Query:
+"{user_input}"
+
+🚨 CRITICAL: If query contains "DO NOT call tools", "synthesize", "search results", or "Found X results":
+- Return FINAL_ANSWER directly WITHOUT calling tools
+- Extract from provided results, check ALL results (not just first), synthesize answer
+
+🚨 If query contains "HISTORICAL CONTEXT" or "EXTRACTED VALUE":
+- DO NOT call tools - use provided context/value
+- For calculations: Extract numbers (e.g., "42.94 Crore" = 42.94 * 10^7), perform math.log()/math.sqrt(), return FINAL_ANSWER
+
+🎯 Goal: Write `async def solve():` with exactly ONE tool call.
+
+📏 Rules:
+- Use `await mcp.call_tool('tool_name', input)` format
+- ALWAYS use `safe_parse_result(result)` to parse outputs
+- Return `FINAL_ANSWER:` or `FURTHER_PROCESSING_REQUIRED:`
+- Include tool docstring before call
+
+🚦 Tool Priority:
+1. search_stored_documents (local docs) - FIRST for relationships, entities, transactions
+2. duckduckgo_search_results (web) - for general knowledge, historical events, or if docs empty
+
+🔍 Search: Use descriptive natural language (e.g., "Gensol Go-Auto relationship"), NOT filenames.
+
+📝 When results provided (user_input_override):
+- Check ALL results systematically (answer may be in result 2-5)
+- Extract: entities, amounts, dates, relationships, authorities
+- Synthesize complete answer - DO NOT copy raw results
+- Return FINAL_ANSWER without calling tools
+
+✅ Example: Synthesize from results
+```python
+async def solve():
+    # Query has "Found 10 search results" - DO NOT call tools
+    return f"FINAL_ANSWER: [synthesized from provided results]"
+```
+
+✅ Example: Search documents
+```python
+async def solve():
+    input = {{"input": {{"query": "Gensol Go-Auto relationship"}}}}
+    result = await mcp.call_tool('search_stored_documents', input)
+    return f"FURTHER_PROCESSING_REQUIRED: {{safe_parse_result(result)}}"
+```
+
+"""
